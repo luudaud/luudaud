@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7A59,100:7B61FF&height=180&section=header&text=Luiza%20Daud&fontSize=46&fontColor=ffffff&desc=People%20Product%20%26%20AI%20Analyst&descSize=18&descAlignY=72&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7A59,100:7B61FF&height=180&section=header&text=Luiza%20Daud&fontSize=46&fontColor=ffffff&desc=People%20Product%20and%20AI%20Analyst&descSize=18&descAlignY=72" width="100%"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3500&pause=900&color=7B61FF&center=true&vCenter=true&width=620&lines=Products+%26+Artificial+Intelligence;Automating+what+used+to+be+manual;Working+smarter%2C+not+just+faster" alt="Typing SVG" />
